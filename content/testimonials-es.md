@@ -1,0 +1,31 @@
+# Testimonios
+
+## Testimonio 1
+**Quote:** En pocas semanas, la alianza con infinity6 logró transformar los datos en acciones inteligentes que generaron un impacto inmediato y medible.
+**Author:** Marcus Sanchez
+**Title:** Accionista de EMS Farma
+**Company:** EMS Farma
+**LinkedIn:** https://www.linkedin.com/in/marcus-sanchez-0710ba1b3/
+**Rating:** 5
+
+---
+
+## Testimonio 2
+**Quote:** La alianza con infinity6 demuestra el poder de los datos como activo estratégico: IA avanzada y visión de negocio que se traducen en valor real para la empresa.
+**Author:** Namir Bernardo
+**Title:** Gerente de Datos y Analítica
+**Company:** Unicred do Brasil
+**LinkedIn:** https://www.linkedin.com/in/namirbernardo
+**Rating:** 5
+
+---
+
+## Testimonio 3
+**Quote:** Producto de alta capacidad técnica y con excelentes resultados de negocio. Soluciones creativas y eficaces.
+**Author:** Paulo Lima
+**Title:** Gerente de Nuevos Canales
+**Company:** Grupo EMS
+**LinkedIn:** https://www.linkedin.com/in/pauloelima/
+**Rating:** 5
+
+---
